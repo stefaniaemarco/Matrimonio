@@ -573,6 +573,36 @@ footer p {
     font-size: 25px;
   }
 }
+  
+.iban-box {
+  margin-top: 28px;
+  padding: 25px 15px;
+  background: #fffaf5;
+  border: 1px solid #eadbc7;
+  border-radius: 12px;
+}
+
+.iban-label {
+  color: #b18b55;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.iban-number {
+  color: #65594d;
+  font-family: Georgia, serif;
+  font-size: clamp(16px, 4vw, 21px);
+  letter-spacing: 1px;
+  overflow-wrap: anywhere;
+}
+
+.iban-owner {
+  color: #8c7965;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
 </style>
 </head>
 <body>
@@ -670,6 +700,39 @@ footer p {
 </div>
 </section>
 
+
+<section class="section">
+  <div class="card">
+    <h2 class="story-title">Un Pensiero per Noi</h2>
+    <div class="story-ornament" aria-hidden="true">✧</div>
+
+    <p>
+      Il regalo più bello sarà condividere con voi
+      il nostro giorno speciale.
+      <br><br>
+      Per chi desiderasse contribuire al nostro
+      futuro insieme, lasciamo qui le coordinate
+      del nostro conto.
+    </p>
+
+    <div class="iban-box">
+      <p class="iban-label">IBAN</p>
+      <p class="iban-number">
+        IT84 A084 9169 6600 0008 0000 869
+      </p>
+
+      <p class="iban-owner">
+        Intestatari<br>
+        Stefania Vollaro &amp; Marco Lanzillo
+      </p>
+
+      <button class="map-btn" type="button"
+        onclick="navigator.clipboard.writeText('IT84A0849169660000080000869').then(() => this.textContent='IBAN copiato!')">
+        Copia IBAN
+      </button>
+    </div>
+  </div>
+</section>
 
   <footer><h2>Stefania &amp; Marco</h2><p>Grazie per far parte della nostra storia.</p></footer>
 </div>
